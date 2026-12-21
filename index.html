@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penegak Laksana 2026/2027 - SMA Negeri 1 Kutowinangun</title>
+  <meta name="description" content="Informasi kelompok dan alur penempuhan Penegak Laksana 2026/2027 SMA Negeri 1 Kutowinangun">
+  <style>
+    :root{--bg:#070b14;--panel:#111a2e;--gold:#d4af37;--gold2:#f5d77f;--text:#f3f4f6;--muted:#a8b0bf;--line:rgba(212,175,55,.28)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(circle at 15% 10%,rgba(212,175,55,.09),transparent 35%),radial-gradient(circle at 85% 30%,rgba(30,58,138,.25),transparent 45%),var(--bg);color:var(--text);line-height:1.6}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:40px 40px}
+    .container{width:min(1100px,calc(100% - 32px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,11,20,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--gold2);font-weight:800;font-size:.9rem}
+    .badge{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),#9a7b1c);font-size:1.1rem}
+    nav{display:flex;gap:18px}nav a{color:var(--muted);text-decoration:none;font-size:.9rem}nav a:hover{color:var(--gold2)}
+    .hero{text-align:center;padding:72px 0 50px}
+    .pill{display:inline-block;padding:7px 15px;border:1px solid var(--line);border-radius:999px;background:rgba(212,175,55,.12);color:var(--gold2);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.8px;margin-bottom:18px}
+    h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.12;background:linear-gradient(135deg,#fff 20%,var(--gold2) 75%,var(--gold));background-clip:text;-webkit-background-clip:text;color:transparent}
+    .subtitle{color:var(--gold);font-weight:700;margin:12px 0 16px}
+    .hero p{max-width:680px;margin:auto;color:var(--muted)}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .btn{padding:12px 24px;border-radius:9px;text-decoration:none;font-weight:800;font-size:.92rem}.primary{background:linear-gradient(135deg,var(--gold),#b58e22);color:#070b14}.secondary{border:1px solid var(--line);color:var(--gold2);background:rgba(255,255,255,.03)}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 55px}.stat{padding:18px;text-align:center;border:1px solid var(--line);border-radius:14px;background:rgba(17,26,46,.78)}.stat strong{display:block;color:var(--gold2);font-size:1.7rem}.stat span{color:var(--muted);font-size:.82rem}
+    section{padding:48px 0}.head{text-align:center;margin-bottom:28px}.tag{display:block;color:var(--gold);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:1.3px}.head h2,h2.title{font-size:clamp(1.5rem,4vw,2.1rem)}
+    .timeline,.mission-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card,.mission{position:relative;border:1px solid var(--line);border-radius:16px;background:rgba(17,26,46,.78);padding:24px;overflow:hidden}.card:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--gold),transparent)}.phase{display:inline-block;padding:4px 10px;border-radius:6px;background:rgba(212,175,55,.12);color:var(--gold2);font-size:.75rem;font-weight:800;margin-bottom:10px}.card ul{padding-left:18px;color:var(--muted);font-size:.92rem}.card li{margin:7px 0}
+    .controls{border:1px solid var(--line);border-radius:15px;background:rgba(17,26,46,.78);padding:16px;margin-bottom:22px}.search{position:relative}.search span{position:absolute;left:14px;top:50%;transform:translateY(-50%)}.search input{width:100%;padding:12px 16px 12px 42px;border:1px solid var(--line);border-radius:9px;background:rgba(7,11,20,.8);color:#fff;font-size:.94rem}.search input:focus{outline:none;border-color:var(--gold2)}
+    .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.filter{border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.03);color:var(--muted);padding:7px 13px;font-weight:700;cursor:pointer}.filter.active{background:linear-gradient(135deg,var(--gold),#b58e22);color:#070b14}
+    .groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.group{border:1px solid var(--line);border-radius:15px;background:rgba(17,26,46,.78);overflow:hidden}.group-head{display:flex;justify-content:space-between;align-items:center;padding:13px 18px;background:linear-gradient(90deg,rgba(212,175,55,.18),rgba(30,58,138,.25));border-bottom:1px solid var(--line)}.group-title{color:var(--gold2);font-weight:900}.count{font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--gold)}.members{list-style:none;padding:8px 0}.member{display:flex;justify-content:space-between;align-items:center;padding:8px 18px;border-bottom:1px solid rgba(255,255,255,.04);font-size:.88rem}.member:last-child{border:0}.member.highlight{background:rgba(212,175,55,.16);border-left:3px solid var(--gold2)}.left{display:flex;gap:9px}.number{color:var(--gold);font-weight:800;width:18px}.class{font-size:.72rem;font-weight:800;padding:2px 7px;border-radius:6px;background:rgba(30,58,138,.45);color:#bfdbfe;white-space:nowrap}
+    .no-result{grid-column:1/-1;text-align:center;padding:35px;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+    .mission-box{border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(14,22,40,.95),rgba(30,58,138,.25));padding:28px}.mission-grid{grid-template-columns:repeat(3,1fr);margin-top:20px}.mission{background:rgba(7,11,20,.6);border:1px solid rgba(212,175,55,.18);padding:17px}.step{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#070b14;font-weight:900;margin-bottom:8px}.mission h3{color:var(--gold2);font-size:1rem}.mission p{color:var(--muted);font-size:.86rem;margin-top:5px}
+    footer{text-align:center;padding:34px 16px;margin-top:50px;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem}footer strong{color:var(--gold2)}
+    @media(max-width:760px){nav{display:none}.hero{padding:48px 0 35px}.stats{grid-template-columns:repeat(2,1fr)}.timeline,.groups,.mission-grid{grid-template-columns:1fr}.container{width:min(100% - 24px,1100px)}}
+  </style>
+</head>
+<body>
+  <header><div class="container nav"><div class="brand"><div class="badge">⚜</div><span>PENEGAK LAKSANA 26/27</span></div><nav><a href="#timeline">Alur Kegiatan</a><a href="#kelompok">Daftar Kelompok</a><a href="#misi">Misi Pertama</a></nav></div></header>
+  <main class="container">
+    <section class="hero">
+      <div class="pill">⚜ Salam Pramuka • Calon Penegak Laksana</div>
+      <h1>WELCOME TO PENEMPUHAN<br>PENEGAK LAKSANA 2026/2027</h1>
+      <div class="subtitle">Ambalan R.A. Kartini &amp; Ki Hajar Dewantara — SMA Negeri 1 Kutowinangun</div>
+      <p>Selamat bergabung bagi seluruh Calon Penegak Laksana dari Dewan Ambalan maupun rekan-rekan pendaftar umum. Langkah baru menuju tingkatan tertinggi Pramuka Penegak dimulai dari sini!</p>
+      <div class="actions"><a class="btn primary" href="#kelompok">Cek Kelompok Saya</a><a class="btn secondary" href="#misi">Lihat Instruksi Awal</a></div>
+    </section>
+    <div class="stats"><div class="stat"><strong>43</strong><span>Total Calon Laksana</span></div><div class="stat"><strong>5</strong><span>Kelompok / Sangga</span></div><div class="stat"><strong>35 + 8</strong><span>Anggota DA &amp; Umum</span></div><div class="stat"><strong>23</strong><span>Poin SKU Laksana</span></div></div>
+    <section id="timeline"><div class="head"><span class="tag">Tahapan Penempuhan</span><h2>Alur Persiapan &amp; Uji SKU</h2></div><div class="timeline">
+      <article class="card"><span class="phase">FASE 1 • MASA LIBUR SEKOLAH</span><h3>Konsolidasi &amp; Cicil SKU Mandiri</h3><ul><li>Pembentukan grup koordinasi kecil di masing-masing kelompok (1–5).</li><li>Pemilihan <strong>Ketua Kelompok</strong>, <strong>Wakil Ketua</strong>, dan <strong>Bendahara</strong>.</li><li>Pengecekan kelengkapan buku SKU Penegak Laksana.</li><li>Menyicil persiapan materi dan poin SKU mandiri sebelum masuk sekolah.</li></ul></article>
+      <article class="card"><span class="phase">FASE 2 • SAAT MASUK SEKOLAH</span><h3>Uji SKU Bersama Pembina Intern</h3><ul><li>Pengujian SKU bersama <strong>Pembina Intern sekolah</strong> resmi dimulai saat KBM aktif kembali.</li><li>Penempuhan fleksibel per kelompok untuk poin individu/praktik singkat.</li><li>Pelaksanaan ujian gabungan serentak untuk poin berskala besar (seperti pionering).</li></ul></article>
+    </div></section>
+    <section id="kelompok"><div class="head"><span class="tag">Pembagian Tim</span><h2>Daftar Kelompok Laksana</h2></div>
+      <div class="controls"><div class="search"><span>🔍</span><input id="search" type="text" placeholder="Ketik namamu atau kelas (contoh: Dio atau XI.FD6)..."></div><div class="filters" id="filters"><button class="filter active" data-group="all">Semua Kelompok (43)</button><button class="filter" data-group="1">Kelompok 1 (8)</button><button class="filter" data-group="2">Kelompok 2 (9)</button><button class="filter" data-group="3">Kelompok 3 (9)</button><button class="filter" data-group="4">Kelompok 4 (8)</button><button class="filter" data-group="5">Kelompok 5 (9)</button></div></div>
+      <div class="groups" id="groups"></div>
+    </section>
+    <section id="misi"><div class="mission-box"><span class="tag">Action Required</span><h2 class="title">Misi Pertama Kelompok</h2><p style="color:var(--muted);margin-top:6px">Setelah menemukan kelompokmu di atas, segera lakukan 3 langkah awal berikut bersama rekan satu tim:</p><div class="mission-grid">
+      <article class="mission"><div class="step">1</div><h3>Buat Grup WhatsApp Kecil</h3><p>Buat grup khusus anggota kelompokmu. Pastikan seluruh anggota sudah masuk dan terangkul.</p></article>
+      <article class="mission"><div class="step">2</div><h3>Pilih Ketua, Wakil &amp; Bendahara</h3><p>Pilih koordinator, wakil yang membantu dan menggantikan saat berhalangan, serta bendahara untuk kas dan logistik.</p></article>
+      <article class="mission"><div class="step">3</div><h3>Konfirmasi di Grup Utama</h3><p>Laporkan nama Ketua, Wakil Ketua, dan Bendahara kelompokmu di grup besar Laksana.</p></article>
+    </div></div></section>
+  </main>
+  <footer><p><strong>Ambalan R.A. Kartini &amp; Ki Hajar Dewantara</strong></p><p>Pangkalan SMA Negeri 1 Kutowinangun • Penempuhan Penegak Laksana 2026/2027</p></footer>
+  <script>
+    const groupsData=[
+      {kelompok:1,members:[["Achmad Nurul Huda","XI.FD2"],["Varida Novianti","XI.FD4"],["M. Khasby Risky Perwira","XI.FD5"],["Hidayah Qibtiyah Ningsih","XI.FD6"],["Zulfa Azka Zakki","XI.FD6"],["Ihsan Kamil Alfadh","XI.FD7"],["Evelyna Zazkia Rakhma","XI.FD9"],["Ananda Khoirunnisa","XI.FD10"]]},
+      {kelompok:2,members:[["M. Akbar Hafidh","XI.FD3"],["Riska Zahrotus Zamaniyah","XI.FD4"],["Zulfikar Rizky Nur Falah","XI.FD4"],["Hendra Juli Saputra","XI.FD6"],["Wulan Syifa Willyaningrum","XI.FD6"],["Danu Hermansyah","XI.FD7"],["Sabrina Novalia Revani","XI.FD7"],["Aurel Lyana Dwi Febriyani","XI.FD8"],["Razita Yaniah","XI.FD8"]]},
+      {kelompok:3,members:[["Ulyatun Salsa Maulida","XI.FD2"],["Dafi Hikmal Ramadhan","XI.FD3"],["Della Wiji Rohajarani","XI.FD4"],["Alfaizza Shafarani","XI.FD6"],["Kesha Aulia Putri","XI.FD6"],["Alysa Nuzulul Azizah","XI.FD8"],["M. Fitra Nursidiq","XI.FD8"],["Khairun Nisa' Salsabila Salmaa","XI.FD9"],["Luthfi Hakim","XI.FD10"]]},
+      {kelompok:4,members:[["Dio Valerian","XI.FD1"],["M. Yatsrib Nugroho","XI.FD1"],["Lu'luatunnafingah","XI.FD2"],["Khomsanudin","XI.FD4"],["Azzahra Elsharie Ananda","XI.FD5"],["Kharisma Nur Chasanah","XI.FD5"],["Diana Rosalia Sekar Pambayun","XI.FD8"],["Ayu Rahmalia","XI.FD10"]]},
+      {kelompok:5,members:[["M. Desfryan Dwiratama","XI.FD2"],["Alfi Alifatul Ma'lufah","XI.FD6"],["Artika Althaf Oktaviani","XI.FD6"],["Lulu Nabila Syaid","XI.FD6"],["Adinda Shabrina Ghaisani","XI.FD7"],["Alvin Maulana Adhi Wijaya","XI.FD7"],["M. Aufa Musyaffa","XI.FD8"],["Faris Azzam Rifkiansyah","XI.FD10"],["Zahra Kamilah Zein","XI.FD10"]]}
+    ];
+    let active="all",query="";
+    const container=document.getElementById("groups");
+    function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]))}
+    function render(){
+      const q=query.trim().toLowerCase();let count=0;
+      container.innerHTML="";
+      groupsData.forEach(g=>{
+        if(active!=="all"&&String(g.kelompok)!==active)return;
+        if(q&&!g.members.some(m=>m[0].toLowerCase().includes(q)||m[1].toLowerCase().includes(q)))return;
+        count++;
+        const members=g.members.map((m,i)=>{
+          const hit=q&&(m[0].toLowerCase().includes(q)||m[1].toLowerCase().includes(q));
+          return `<li class="member ${hit?"highlight":""}"><div class="left"><span class="number">${i+1}.</span><span>${esc(m[0])}</span></div><span class="class">${esc(m[1])}</span></li>`;
+        }).join("");
+        container.insertAdjacentHTML("beforeend",`<article class="group"><div class="group-head"><span class="group-title">KELOMPOK ${g.kelompok}</span><span class="count">${g.members.length} Anggota</span></div><ul class="members">${members}</ul></article>`);
+      });
+      if(!count)container.innerHTML=`<div class="no-result">Tidak ditemukan peserta dengan kata kunci "<strong>${esc(query)}</strong>".</div>`;
+    }
+    document.getElementById("search").addEventListener("input",e=>{query=e.target.value;render()});
+    document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");active=b.dataset.group;render()}));
+    render();
+  </script>
+</body>
+</html>
